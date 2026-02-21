@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot Beans - Home</title>
+    <link rel="stylesheet" href="stylehotbeans.css">
+</head> 
+<body class="apply-page">
+    <nav>
+    <a href="index.html"><img src="image/hotbeanslogo.jpg" alt="Hot Beans Logo"></a>
+    <div class="nav-links">
+        <ul>       
+            <li><a href="index.html">Home</a></li>
+            <li><a href="trainees.html">Our Trainees</a></li>
+            <li><a href="jobrole.html">Job Role</a></li>
+            <li><a href="apply.html" class="active">Apply Now</a></li>
+            <li><a href="courses.html">Web Dev Courses</a></li>
+        </ul>
+    </div>
+</nav>
+<section class="apply-section">
+    <h1>Apply Now</h1>
+    <p>Fill in the form below to join our team!</p>
+
+    <form action="#" method="post" class="apply-form">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="portfolio">Portfolio or GitHub Link</label>
+        <input type="url" id="portfolio" name="portfolio">
+
+        <label for="message">Tell us why you'd like to join</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit" class="btn">Submit Application</button>
+    </form>
+</section>
+
+</body>
+</html>
